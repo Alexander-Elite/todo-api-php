@@ -1,0 +1,17 @@
+# Получить список задач
+curl http://todo-api-php/api/tasks
+
+# Создать задачу
+curl -X POST http://todo-api-php/api/tasks -H "Content-Type: application/json" -d "{\"title\":\"123\",\"description\":\"333\"}"
+
+# Получить задачу
+curl http://todo-api-php/api/tasks/1
+
+# Обновить
+curl -X PUT http://todo-api-php/api/tasks/1 -H "Content-Type: application/json" -d "{\"status\":\"done\"}"
+
+# Удалить
+curl -X DELETE http://todo-api-php/api/tasks/1
+
+
+Но это примитивная схема. АПИ необходимо делать как минимум через MVC
